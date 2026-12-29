@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://illyachernigiv2008-hue.github.io/RGR_web/sitemap.xml
