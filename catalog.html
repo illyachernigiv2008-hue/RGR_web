@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="uk" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог мерчу рок- та металкор-гуртів | BREAKDOWN</title>
+    <meta name="description" content="Каталог BREAKDOWN: футболки, худі, лонгсліви, кепки, вініл і нашивки Architects, Metallica, Slipknot та інших гуртів. Ціни від 180 грн.">
+    <link rel="canonical" href="https://illyachernigiv2008-hue.github.io/RGR_web/catalog.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Каталог мерчу рок- та металкор-гуртів | BREAKDOWN">
+    <meta property="og:description" content="Каталог BREAKDOWN: футболки, худі, лонгсліви, кепки, вініл і нашивки Architects, Metallica, Slipknot та інших гуртів. Ціни від 180 грн.">
+    <meta property="og:url" content="https://illyachernigiv2008-hue.github.io/RGR_web/catalog.html">
+    <meta property="og:image" content="https://illyachernigiv2008-hue.github.io/RGR_web/img/og-cover.png">
+
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- стилі фреймворка через CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- шрифти та власні стилі, обовʼязково після фреймворка -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Oswald:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">BREAKDOWN</a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="reviews.html">Відгуки</a></li>
+                        <li class="nav-item"><a class="nav-link" href="order.html">Замовлення</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container py-5">
+            <h1 class="mb-2">Каталог мерчу</h1>
+            <p class="text-body-secondary mb-4">
+                Футболки, худі, лонгсліви, кепки, вініл і нашивки рок- та металкор-гуртів.
+            </p>
+
+            <!-- панель показує js/catalog.js; без JavaScript видно всі товари -->
+            <form class="mb-4" id="catalog-controls" role="search" hidden>
+                <div class="row mb-3">
+                    <div class="col-12 col-md-6">
+                        <label for="catalog-search" class="form-label">Пошук за назвою</label>
+                        <input type="search" class="form-control" id="catalog-search" placeholder="Наприклад, Architects" autocomplete="off">
+                    </div>
+                </div>
+                <div class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Тип товару">
+                    <button type="button" class="btn btn-outline-light btn-sm active" data-filter="all" aria-pressed="true">Усі</button>
+                    <button type="button" class="btn btn-outline-light btn-sm" data-filter="tee" aria-pressed="false">Футболки</button>
+                    <button type="button" class="btn btn-outline-light btn-sm" data-filter="hoodie" aria-pressed="false">Худі</button>
+                    <button type="button" class="btn btn-outline-light btn-sm" data-filter="longsleeve" aria-pressed="false">Лонгсліви</button>
+                    <button type="button" class="btn btn-outline-light btn-sm" data-filter="cap" aria-pressed="false">Кепки</button>
+                    <button type="button" class="btn btn-outline-light btn-sm" data-filter="vinyl" aria-pressed="false">Вініл</button>
+                    <button type="button" class="btn btn-outline-light btn-sm" data-filter="patch" aria-pressed="false">Нашивки</button>
+                </div>
+                <p class="text-body-secondary mb-0" id="catalog-count" aria-live="polite"></p>
+            </form>
+
+            <p class="lead" id="catalog-empty" hidden>Нічого не знайдено. Спробуйте іншу назву або тип товару.</p>
+
+            <div class="row g-4" id="catalog-list">
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Bring Me The Horizon «Sempiternal»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/bmth-tee.svg" class="card-img-top img-fluid" width="600" height="600"
+                             alt="Чорна футболка зі світлим написом BMTH Sempiternal і принтом на грудях">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Bring Me The Horizon «Sempiternal»</h2>
+                            <p class="card-text text-body-secondary">Чорна оверсайз-футболка з принтом обкладинки альбому.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">890 грн</p>
+                            <a href="order.html?item=bmth-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Bring Me The Horizon «Sempiternal»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="hoodie" data-title="Худі Architects «Holy Hell»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/architects-hoodie.svg" class="card-img-top img-fluid" width="600" height="600"
+                             alt="Темно-сіре худі зі світлим написом Architects Holy Hell і кишенею-кенгуру">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Худі Architects «Holy Hell»</h2>
+                            <p class="card-text text-body-secondary">Тепле худі з начосом, кишеня-кенгуру та принт на спині.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1690 грн</p>
+                            <a href="order.html?item=architects-hoodie" class="btn btn-primary mt-auto" aria-label="Купити: Худі Architects «Holy Hell»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="longsleeve" data-title="Лонгслів Parkway Drive «Darker Still»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/parkway-longsleeve.svg" class="card-img-top img-fluid" width="600" height="600"
+                             alt="Чорний лонгслів із бежевим принтом Parkway Darker Still">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Лонгслів Parkway Drive «Darker Still»</h2>
+                            <p class="card-text text-body-secondary">Лонгслів із принтами на рукавах, щільна бавовна.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1190 грн</p>
+                            <a href="order.html?item=parkway-longsleeve" class="btn btn-primary mt-auto" aria-label="Купити: Лонгслів Parkway Drive «Darker Still»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка While She Sleeps «Sleeps Society»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/wss-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Біла футболка з чорним написом WSS Sleeps Society">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка While She Sleeps «Sleeps Society»</h2>
+                            <p class="card-text text-body-secondary">Біла футболка з логотипом фан-спільноти гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">850 грн</p>
+                            <a href="order.html?item=wss-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка While She Sleeps «Sleeps Society»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="vinyl" data-title="Вініл Slipknot «Iowa» (2LP)">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/slipknot-vinyl.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Платівка Slipknot Iowa в темно-червоному конверті з написом 2 LP">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Вініл Slipknot «Iowa» (2LP)</h2>
+                            <p class="card-text text-body-secondary">Подвійна вінілова платівка з буклетом і постером.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1450 грн</p>
+                            <a href="order.html?item=slipknot-vinyl" class="btn btn-primary mt-auto" aria-label="Купити: Вініл Slipknot «Iowa» (2LP)">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="cap" data-title="Кепка Metallica «Master of Puppets»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/metallica-cap.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна бейсболка з білим написом Metallica та червоним Master of Puppets">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Кепка Metallica «Master of Puppets»</h2>
+                            <p class="card-text text-body-secondary">Бейсболка з обʼємною вишивкою та регульованою застібкою.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">690 грн</p>
+                            <a href="order.html?item=metallica-cap" class="btn btn-primary mt-auto" aria-label="Купити: Кепка Metallica «Master of Puppets»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="patch" data-title="Нашивка Bury Tomorrow">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/bury-tomorrow-patch.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна прямокутна нашивка Bury Tomorrow з червоною облямівкою">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Нашивка Bury Tomorrow</h2>
+                            <p class="card-text text-body-secondary">Тканинна нашивка на куртку або рюкзак, 10 × 8 см.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">190 грн</p>
+                            <a href="order.html?item=bury-tomorrow-patch" class="btn btn-primary mt-auto" aria-label="Купити: Нашивка Bury Tomorrow">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Spiritbox «Eternal Blue»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/spiritbox-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Темно-синя футболка з блакитним принтом Spiritbox Eternal Blue">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Spiritbox «Eternal Blue»</h2>
+                            <p class="card-text text-body-secondary">Темно-синя футболка з блакитним принтом дебютного альбому.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">890 грн</p>
+                            <a href="order.html?item=spiritbox-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Spiritbox «Eternal Blue»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="hoodie" data-title="Худі If I Were You">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/iiwy-hoodie.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорне худі з червоним написом If I Were You на грудях">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Худі If I Were You</h2>
+                            <p class="card-text text-body-secondary">Чорне худі з червоним логотипом гурту на грудях.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1590 грн</p>
+                            <a href="order.html?item=iiwy-hoodie" class="btn btn-primary mt-auto" aria-label="Купити: Худі If I Were You">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Killswitch Engage «Alive or Just Breathing»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/kse-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Графітова футболка з білим принтом Killswitch Engage Alive or Just Breathing">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Killswitch Engage «Alive or Just Breathing»</h2>
+                            <p class="card-text text-body-secondary">Сіра футболка з принтом культового альбому 2002 року.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">920 грн</p>
+                            <a href="order.html?item=kse-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Killswitch Engage «Alive or Just Breathing»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="hoodie" data-title="Худі Killswitch Engage Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/kse-hoodie.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорне худі з білим написом Killswitch Engage, Since 1999">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Худі Killswitch Engage Logo</h2>
+                            <p class="card-text text-body-secondary">Чорне худі з великим білим логотипом гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1650 грн</p>
+                            <a href="order.html?item=kse-hoodie" class="btn btn-primary mt-auto" aria-label="Купити: Худі Killswitch Engage Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="vinyl" data-title="Вініл Killswitch Engage «Alive or Just Breathing»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/kse-vinyl.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Платівка Killswitch Engage Alive or Just Breathing у темно-синьому конверті">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Вініл Killswitch Engage «Alive or Just Breathing»</h2>
+                            <p class="card-text text-body-secondary">Перевидання альбому на 180-грамовому вінілі.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1350 грн</p>
+                            <a href="order.html?item=kse-vinyl" class="btn btn-primary mt-auto" aria-label="Купити: Вініл Killswitch Engage «Alive or Just Breathing»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Hollow Front Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/hollow-front-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка з блакитним написом Hollow Front і принтом на грудях">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Hollow Front Logo</h2>
+                            <p class="card-text text-body-secondary">Чорна футболка з холодним блакитним лого гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">850 грн</p>
+                            <a href="order.html?item=hollow-front-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Hollow Front Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="patch" data-title="Нашивка Hollow Front">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/hollow-front-patch.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна прямокутна нашивка Hollow Front з блакитною облямівкою">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Нашивка Hollow Front</h2>
+                            <p class="card-text text-body-secondary">Вишита нашивка з логотипом, 10 × 8 см.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">180 грн</p>
+                            <a href="order.html?item=hollow-front-patch" class="btn btn-primary mt-auto" aria-label="Купити: Нашивка Hollow Front">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Accept «Balls to the Wall»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/accept-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка з жовтим принтом Accept Balls to the Wall">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Accept «Balls to the Wall»</h2>
+                            <p class="card-text text-body-secondary">Чорна футболка з принтом класики німецького хеві-металу.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">890 грн</p>
+                            <a href="order.html?item=accept-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Accept «Balls to the Wall»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="vinyl" data-title="Вініл Accept «Balls to the Wall»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/accept-vinyl.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Платівка Accept Balls to the Wall у сірому конверті з жовтими написами">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Вініл Accept «Balls to the Wall»</h2>
+                            <p class="card-text text-body-secondary">Платівка з гімнами німецького металу 1983 року.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1250 грн</p>
+                            <a href="order.html?item=accept-vinyl" class="btn btn-primary mt-auto" aria-label="Купити: Вініл Accept «Balls to the Wall»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Judas Priest «British Steel»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/judas-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка зі сріблястим принтом Judas Priest British Steel">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Judas Priest «British Steel»</h2>
+                            <p class="card-text text-body-secondary">Футболка з принтом легендарного альбому 1980 року.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">920 грн</p>
+                            <a href="order.html?item=judas-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Judas Priest «British Steel»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="longsleeve" data-title="Лонгслів Judas Priest «Painkiller»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/judas-longsleeve.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорний лонгслів із сірим принтом Judas Priest Painkiller і написом на рукаві">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Лонгслів Judas Priest «Painkiller»</h2>
+                            <p class="card-text text-body-secondary">Лонгслів із принтом альбому та написами на рукавах.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1250 грн</p>
+                            <a href="order.html?item=judas-longsleeve" class="btn btn-primary mt-auto" aria-label="Купити: Лонгслів Judas Priest «Painkiller»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="cap" data-title="Кепка Judas Priest Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/judas-cap.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна бейсболка зі сріблястим написом Judas Priest і червоним Heavy Metal">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Кепка Judas Priest Logo</h2>
+                            <p class="card-text text-body-secondary">Чорна бейсболка зі сріблястою вишивкою логотипа.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">720 грн</p>
+                            <a href="order.html?item=judas-cap" class="btn btn-primary mt-auto" aria-label="Купити: Кепка Judas Priest Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка The Wise Man's Fear Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/twmf-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка із зеленим принтом The Wise Man's Fear">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка The Wise Man's Fear Logo</h2>
+                            <p class="card-text text-body-secondary">Футболка з казковим зеленим лого гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">870 грн</p>
+                            <a href="order.html?item=twmf-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка The Wise Man's Fear Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="hoodie" data-title="Худі The Wise Man's Fear">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/twmf-hoodie.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Темно-зелене худі із золотистим написом The Wise Man's Fear на грудях">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Худі The Wise Man's Fear</h2>
+                            <p class="card-text text-body-secondary">Темно-зелене худі з принтом на грудях.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1620 грн</p>
+                            <a href="order.html?item=twmf-hoodie" class="btn btn-primary mt-auto" aria-label="Купити: Худі The Wise Man's Fear">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Architects «For Those That Wish to Exist»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/architects-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Біла футболка з чорним принтом Architects For Those That Wish to Exist">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Architects «For Those That Wish to Exist»</h2>
+                            <p class="card-text text-body-secondary">Біла футболка з мінімалістичним принтом альбому.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">890 грн</p>
+                            <a href="order.html?item=architects-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Architects «For Those That Wish to Exist»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="cap" data-title="Кепка Architects Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/architects-cap.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна бейсболка з білим написом Architects і червоним Brighton">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Кепка Architects Logo</h2>
+                            <p class="card-text text-body-secondary">Чорна бейсболка з білим вишитим логотипом.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">690 грн</p>
+                            <a href="order.html?item=architects-cap" class="btn btn-primary mt-auto" aria-label="Купити: Кепка Architects Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка City State Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/city-state-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка з помаранчевим написом City State і принтом на грудях">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка City State Logo</h2>
+                            <p class="card-text text-body-secondary">Футболка з помаранчевим логотипом гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">840 грн</p>
+                            <a href="order.html?item=city-state-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка City State Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="patch" data-title="Нашивка City State">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/city-state-patch.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна прямокутна нашивка City State з помаранчевою облямівкою">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Нашивка City State</h2>
+                            <p class="card-text text-body-secondary">Вишита нашивка з логотипом, 10 × 8 см.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">180 грн</p>
+                            <a href="order.html?item=city-state-patch" class="btn btn-primary mt-auto" aria-label="Купити: Нашивка City State">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Currents «The Death We Seek»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/currents-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка із сіро-блакитним принтом Currents The Death We Seek">
+                        <span class="badge text-bg-danger position-absolute top-0 end-0 m-3">Новинка</span>
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Currents «The Death We Seek»</h2>
+                            <p class="card-text text-body-secondary">Чорна футболка з принтом альбому 2023 року.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">890 грн</p>
+                            <a href="order.html?item=currents-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Currents «The Death We Seek»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="longsleeve" data-title="Лонгслів Currents «The Way It Ends»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/currents-longsleeve.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорний лонгслів зі світлим принтом Currents The Way It Ends і написом на рукаві">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Лонгслів Currents «The Way It Ends»</h2>
+                            <p class="card-text text-body-secondary">Лонгслів із принтом альбому та лого на рукаві.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1190 грн</p>
+                            <a href="order.html?item=currents-longsleeve" class="btn btn-primary mt-auto" aria-label="Купити: Лонгслів Currents «The Way It Ends»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="vinyl" data-title="Вініл Parkway Drive «Ire»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/parkway-vinyl.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Платівка Parkway Drive Ire в коричневому конверті">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Вініл Parkway Drive «Ire»</h2>
+                            <p class="card-text text-body-secondary">Платівка з альбомом, що змінив звучання гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1350 грн</p>
+                            <a href="order.html?item=parkway-vinyl" class="btn btn-primary mt-auto" aria-label="Купити: Вініл Parkway Drive «Ire»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="hoodie" data-title="Худі Bring Me The Horizon Logo">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/bmth-hoodie.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Графітове худі з чорним написом Bring Me The Horizon на грудях">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Худі Bring Me The Horizon Logo</h2>
+                            <p class="card-text text-body-secondary">Сіре худі з чорним логотипом гурту.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">1690 грн</p>
+                            <a href="order.html?item=bmth-hoodie" class="btn btn-primary mt-auto" aria-label="Купити: Худі Bring Me The Horizon Logo">Купити</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4" data-type="tee" data-title="Футболка Metallica «Master of Puppets»">
+                    <article class="card h-100 shadow-sm">
+                        <img src="img/metallica-tee.svg" class="card-img-top img-fluid" width="600" height="600" loading="lazy"
+                             alt="Чорна футболка з білим принтом Metallica Master of Puppets">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Футболка Metallica «Master of Puppets»</h2>
+                            <p class="card-text text-body-secondary">Чорна футболка з класичним принтом 1986 року.</p>
+                            <p class="price fs-5 fw-semibold text-primary mb-3">920 грн</p>
+                            <a href="order.html?item=metallica-tee" class="btn btn-primary mt-auto" aria-label="Купити: Футболка Metallica «Master of Puppets»">Купити</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top bg-body-tertiary py-5">
+        <div class="container">
+            <div class="row g-4 small">
+                <section class="col-12 col-md-4">
+                    <h2 class="h6 text-uppercase">BREAKDOWN</h2>
+                    <p class="text-body-secondary mb-1">Мерч рок- та металкор-гуртів з доставкою по Україні.</p>
+                    <p class="text-body-secondary mb-0">&copy; 2026 BREAKDOWN. Навчальний проєкт, товари не продаються.</p>
+                </section>
+                <section class="col-12 col-md-4">
+                    <h2 class="h6 text-uppercase">Контакти</h2>
+                    <p class="text-body-secondary mb-1">м. Чернігів, вул. Шевченка, 95</p>
+                    <p class="mb-1"><a class="link-body-emphasis" href="tel:+380441234567">+380 44 123 45 67</a></p>
+                    <p class="mb-0"><a class="link-body-emphasis" href="mailto:hello@breakdown.example">hello@breakdown.example</a></p>
+                </section>
+                <section class="col-12 col-md-4">
+                    <h2 class="h6 text-uppercase">Магазин</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li><a class="link-body-emphasis" href="catalog.html">Каталог</a></li>
+                        <li><a class="link-body-emphasis" href="delivery.html">Доставка та оплата</a></li>
+                        <li><a class="link-body-emphasis" href="reviews.html">Відгуки</a></li>
+                        <li><a class="link-body-emphasis" href="order.html">Замовлення</a></li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </footer>
+
+    <!-- скрипти фреймворка перед закриттям body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/catalog.js" defer></script>
+</body>
+</html>
