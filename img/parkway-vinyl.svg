@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#151515"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect x="110" y="130" width="300" height="300" fill="#4a3a22" stroke="#000" stroke-width="3"/>
+  <circle cx="370" cy="280" r="148" fill="#0b0b0b"/>
+  <circle cx="370" cy="280" r="120" fill="none" stroke="#222" stroke-width="2"/>
+  <circle cx="370" cy="280" r="95" fill="none" stroke="#222" stroke-width="2"/>
+  <circle cx="370" cy="280" r="45" fill="#4a3a22"/>
+  <circle cx="370" cy="280" r="6" fill="#111"/>
+  <rect x="110" y="130" width="230" height="300" fill="#5a4628" stroke="#000" stroke-width="3"/>
+  <text x="225" y="230" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="27" fill="#f1e6cf" letter-spacing="1">PARKWAY DRIVE</text>
+  <text x="225" y="300" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="44" fill="#f1e6cf">IRE</text>
+  <text x="225" y="400" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="18" fill="#f1e6cf" letter-spacing="4">LP</text>
+</svg>

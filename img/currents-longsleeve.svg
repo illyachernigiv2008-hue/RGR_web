@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#151515"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <path d="M190 120 L250 100 Q300 135 350 100 L410 120 L455 175 L500 470 L450 480 L405 260 L405 500 L195 500 L195 260 L150 480 L100 470 L145 175 Z" fill="#1c1c1c" stroke="#000" stroke-opacity=".5" stroke-width="3"/>
+  <text x="0" y="0" transform="translate(470 300) rotate(80)" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="14" fill="#d9e3ec" opacity=".8" letter-spacing="3">CURRENTS</text>
+  <text x="300" y="235" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="34" fill="#d9e3ec" letter-spacing="1">CURRENTS</text>
+  <rect x="235" y="255" width="130" height="100" fill="none" stroke="#d9e3ec" stroke-width="4"/>
+  <path d="M250 340 L285 280 L310 315 L330 295 L350 340 Z" fill="#d9e3ec" opacity=".8"/>
+  <text x="300" y="385" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="20" fill="#d9e3ec" letter-spacing="2">THE WAY IT ENDS</text>
+</svg>

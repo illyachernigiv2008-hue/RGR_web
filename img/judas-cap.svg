@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#151515"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <path d="M150 350 Q150 190 300 180 Q450 190 450 350 Z" fill="#1b1b1b" stroke="#000" stroke-width="3"/>
+  <path d="M150 350 Q300 330 450 350 Q520 360 540 395 Q420 380 300 380 Q180 380 150 350 Z" fill="#141414" stroke="#000" stroke-width="3"/>
+  <circle cx="300" cy="186" r="9" fill="#2a2a2a"/>
+  <text x="300" y="290" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="37" fill="#d6d9de" letter-spacing="2">JUDAS PRIEST</text>
+  <text x="300" y="322" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="16" fill="#C1121F" letter-spacing="3">HEAVY METAL</text>
+</svg>

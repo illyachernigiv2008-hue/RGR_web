@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#151515"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <path d="M185 140 Q205 70 300 70 Q395 70 415 140 L465 175 L505 470 L455 480 L410 270 L410 505 L190 505 L190 270 L145 480 L95 470 L135 175 Z" fill="#1f3326" stroke="#000" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M245 125 Q300 175 355 125" fill="none" stroke="#e7d89a" stroke-opacity=".35" stroke-width="6"/><rect x="230" y="410" width="140" height="60" rx="10" fill="none" stroke="#e7d89a" stroke-opacity=".25" stroke-width="4"/>
+  <text x="300" y="250" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="19" fill="#e7d89a" letter-spacing="1">THE WISE MAN&#39;S FEAR</text>
+  <rect x="235" y="270" width="130" height="100" fill="none" stroke="#e7d89a" stroke-width="4"/>
+  <path d="M250 355 L285 295 L310 330 L330 310 L350 355 Z" fill="#e7d89a" opacity=".8"/>
+  <text x="300" y="400" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="20" fill="#e7d89a" letter-spacing="2">EST. 2011</text>
+</svg>

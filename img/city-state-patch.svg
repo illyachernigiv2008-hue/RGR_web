@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#151515"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g transform="rotate(-8 300 300)">
+  <rect x="140" y="190" width="320" height="220" rx="18" fill="#141414" stroke="#ff8a3d" stroke-width="10" stroke-dasharray="14 8"/>
+  <text x="300" y="295" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="44" fill="#ffe3cf" letter-spacing="2">CITY STATE</text>
+  <text x="300" y="345" text-anchor="middle" font-family="Impact, 'Oswald', 'Arial Black', sans-serif" font-size="20" fill="#9a9a9a" letter-spacing="4">PATCH 10×8</text>
+  </g>
+</svg>
