@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Замовлення | BREAKDOWN</title>
+    <meta name="description" content="Форма замовлення мерчу рок- та металкор-гуртів у BREAKDOWN: оберіть товар, розмір і спосіб отримання. Навчальний проєкт, демонстраційний режим.">
+    <link rel="canonical" href="https://illyachernigiv2008-hue.github.io/RGR_web/order.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Замовлення | BREAKDOWN">
+    <meta property="og:description" content="Форма замовлення мерчу рок- та металкор-гуртів у BREAKDOWN: оберіть товар, розмір і спосіб отримання. Навчальний проєкт, демонстраційний режим.">
+    <meta property="og:url" content="https://illyachernigiv2008-hue.github.io/RGR_web/order.html">
+    <meta property="og:image" content="https://illyachernigiv2008-hue.github.io/RGR_web/img/og-cover.png">
+
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- стилі фреймворка через CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- шрифти та власні стилі, обовʼязково після фреймворка -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Oswald:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- логіка форми замовлення -->
+    <script src="js/order.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">BREAKDOWN</a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="reviews.html">Відгуки</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="order.html">Замовлення</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container py-5">
+            <h1 class="mb-4">Оформити замовлення</h1>
+            <p class="alert alert-warning">Демонстраційний режим: це навчальний проєкт, товари не продаються, а дані форми нікуди не надсилаються й не зберігаються.</p>
+            <noscript><p class="alert alert-danger">Для роботи форми потрібно ввімкнути JavaScript у браузері.</p></noscript>
+
+            <form class="row g-3" id="order-form">
+                <div class="col-md-8">
+                    <label for="product" class="form-label">Товар</label>
+                    <select class="form-select" id="product" name="product" autocomplete="off" required>
+                        <option value="">Оберіть товар</option>
+                        <optgroup label="Футболки">
+                            <option value="bmth-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Bring Me The Horizon «Sempiternal», 890 грн</option>
+                            <option value="wss-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка While She Sleeps «Sleeps Society», 850 грн</option>
+                            <option value="spiritbox-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Spiritbox «Eternal Blue», 890 грн</option>
+                            <option value="kse-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Killswitch Engage «Alive or Just Breathing», 920 грн</option>
+                            <option value="hollow-front-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Hollow Front Logo, 850 грн</option>
+                            <option value="accept-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Accept «Balls to the Wall», 890 грн</option>
+                            <option value="judas-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Judas Priest «British Steel», 920 грн</option>
+                            <option value="twmf-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка The Wise Man's Fear Logo, 870 грн</option>
+                            <option value="architects-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Architects «For Those That Wish to Exist», 890 грн</option>
+                            <option value="city-state-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка City State Logo, 840 грн</option>
+                            <option value="currents-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Currents «The Death We Seek», 890 грн</option>
+                            <option value="metallica-tee" data-sizes="XS,S,M,L,XL,XXL">Футболка Metallica «Master of Puppets», 920 грн</option>
+                        </optgroup>
+                        <optgroup label="Худі">
+                            <option value="architects-hoodie" data-sizes="S,M,L,XL,XXL">Худі Architects «Holy Hell», 1690 грн</option>
+                            <option value="iiwy-hoodie" data-sizes="S,M,L,XL,XXL">Худі If I Were You, 1590 грн</option>
+                            <option value="kse-hoodie" data-sizes="S,M,L,XL,XXL">Худі Killswitch Engage Logo, 1650 грн</option>
+                            <option value="twmf-hoodie" data-sizes="S,M,L,XL,XXL">Худі The Wise Man's Fear, 1620 грн</option>
+                            <option value="bmth-hoodie" data-sizes="S,M,L,XL,XXL">Худі Bring Me The Horizon Logo, 1690 грн</option>
+                        </optgroup>
+                        <optgroup label="Лонгсліви">
+                            <option value="parkway-longsleeve" data-sizes="S,M,L,XL,XXL">Лонгслів Parkway Drive «Darker Still», 1190 грн</option>
+                            <option value="judas-longsleeve" data-sizes="S,M,L,XL,XXL">Лонгслів Judas Priest «Painkiller», 1250 грн</option>
+                            <option value="currents-longsleeve" data-sizes="S,M,L,XL,XXL">Лонгслів Currents «The Way It Ends», 1190 грн</option>
+                        </optgroup>
+                        <optgroup label="Кепки">
+                            <option value="metallica-cap" data-sizes="Універсальний">Кепка Metallica «Master of Puppets», 690 грн</option>
+                            <option value="judas-cap" data-sizes="Універсальний">Кепка Judas Priest Logo, 720 грн</option>
+                            <option value="architects-cap" data-sizes="Універсальний">Кепка Architects Logo, 690 грн</option>
+                        </optgroup>
+                        <optgroup label="Вініл">
+                            <option value="slipknot-vinyl">Вініл Slipknot «Iowa» (2LP), 1450 грн</option>
+                            <option value="kse-vinyl">Вініл Killswitch Engage «Alive or Just Breathing», 1350 грн</option>
+                            <option value="accept-vinyl">Вініл Accept «Balls to the Wall», 1250 грн</option>
+                            <option value="parkway-vinyl">Вініл Parkway Drive «Ire», 1350 грн</option>
+                        </optgroup>
+                        <optgroup label="Нашивки">
+                            <option value="bury-tomorrow-patch">Нашивка Bury Tomorrow, 190 грн</option>
+                            <option value="hollow-front-patch">Нашивка Hollow Front, 180 грн</option>
+                            <option value="city-state-patch">Нашивка City State, 180 грн</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label for="size" class="form-label">Розмір</label>
+                    <select class="form-select" id="size" name="size" autocomplete="off" disabled>
+                        <option value="">Спершу оберіть товар</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="name" class="form-label">Імʼя та прізвище</label>
+                    <input type="text" class="form-control" id="name" name="name" autocomplete="name" pattern=".*\S.*" title="Введіть імʼя та прізвище" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="phone" class="form-label">Телефон</label>
+                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="+380 XX XXX XX XX" autocomplete="tel" pattern="\s*(\+?38)?[\s\-]*\(?0([\s\(\)\-]*[0-9]){9}\s*" title="Номер у форматі +380 XX XXX XX XX" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="delivery-method" class="form-label">Спосіб отримання</label>
+                    <select class="form-select" id="delivery-method" name="delivery">
+                        <option value="np">Нова Пошта</option>
+                        <option value="ukrposhta">Укрпошта</option>
+                        <option value="courier">Курʼєр по Чернігову</option>
+                        <option value="pickup">Самовивіз із шоуруму</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <label for="comment" class="form-label">Коментар</label>
+                    <textarea class="form-control" id="comment" name="comment" rows="4" placeholder="Колір, побажання"></textarea>
+                </div>
+                <div class="col-12">
+                    <!-- кнопку вмикає js/order.js -->
+                    <button type="submit" class="btn btn-primary btn-lg px-4" disabled>Оформити замовлення</button>
+                </div>
+            </form>
+            <div class="mt-4" id="order-status" role="status"></div>
+        </section>
+    </main>
+
+    <footer class="border-top bg-body-tertiary py-5">
+        <div class="container">
+            <div class="row g-4 small">
+                <section class="col-12 col-md-4">
+                    <h2 class="h6 text-uppercase">BREAKDOWN</h2>
+                    <p class="text-body-secondary mb-1">Мерч рок- та металкор-гуртів з доставкою по Україні.</p>
+                    <p class="text-body-secondary mb-0">&copy; 2026 BREAKDOWN. Навчальний проєкт, товари не продаються.</p>
+                </section>
+                <section class="col-12 col-md-4">
+                    <h2 class="h6 text-uppercase">Контакти</h2>
+                    <p class="text-body-secondary mb-1">м. Чернігів, вул. Шевченка, 95</p>
+                    <p class="mb-1"><a class="link-body-emphasis" href="tel:+380441234567">+380 44 123 45 67</a></p>
+                    <p class="mb-0"><a class="link-body-emphasis" href="mailto:hello@breakdown.example">hello@breakdown.example</a></p>
+                </section>
+                <section class="col-12 col-md-4">
+                    <h2 class="h6 text-uppercase">Магазин</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li><a class="link-body-emphasis" href="catalog.html">Каталог</a></li>
+                        <li><a class="link-body-emphasis" href="delivery.html">Доставка та оплата</a></li>
+                        <li><a class="link-body-emphasis" href="reviews.html">Відгуки</a></li>
+                        <li><a class="link-body-emphasis" href="order.html">Замовлення</a></li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </footer>
+
+    <!-- скрипти фреймворка перед закриттям body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
