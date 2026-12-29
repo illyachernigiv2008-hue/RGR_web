@@ -1,0 +1,82 @@
+/* css/style.css — налаштування Bootstrap під специфікацію BREAKDOWN, підключається після фреймворка */
+[data-bs-theme="dark"] {
+    --bs-body-bg: #121212;
+    --bs-body-bg-rgb: 18, 18, 18;
+    --bs-body-color: #EDEDED;
+    --bs-secondary-color: #9A9A9A;
+    --bs-tertiary-bg: #1C1C1C;
+    --bs-tertiary-bg-rgb: 28, 28, 28;
+    --bs-border-color: #2E2E2E;
+    --bs-body-font-family: 'Inter', Arial, sans-serif;
+    --bs-border-radius: 8px;
+    --bs-primary-rgb: 255, 92, 106;          /* text-primary — світлий акцент для цін */
+    --bs-link-color-rgb: 255, 92, 106;
+    --bs-focus-ring-color: rgba(255, 92, 106, .35);
+}
+
+.btn-primary {
+    --bs-btn-bg: #C1121F;
+    --bs-btn-border-color: #C1121F;
+    --bs-btn-hover-bg: #9E0E19;
+    --bs-btn-hover-border-color: #9E0E19;
+    --bs-btn-active-bg: #9E0E19;
+    --bs-btn-active-border-color: #9E0E19;
+    --bs-btn-border-radius: 24px;
+    --bs-btn-font-weight: 600;
+    transition: background-color .25s ease-out, transform .25s ease-out;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+}
+
+.navbar {
+    --bs-navbar-brand-font-size: 24px;
+    background-color: #1C1C1C !important;
+}
+
+h1, h2, h3, .h5, .h6, .navbar-brand {
+    font-family: 'Oswald', 'Arial Narrow', sans-serif;
+    text-transform: uppercase;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: .2em;
+}
+
+.hero {
+    background: radial-gradient(circle at 80% 20%, rgba(193, 18, 31, .28), transparent 60%);
+}
+
+.hero-eyebrow {
+    color: #FF5C6A;
+    letter-spacing: .2em;
+}
+
+.card {
+    --bs-card-bg: #1C1C1C;
+    transition: transform .25s ease-out, box-shadow .25s ease-out;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .45) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: .01ms !important;
+    }
+}
+
+/* активний пункт меню */
+.navbar .nav-link.active {
+    color: #FF5C6A;
+}
+
+/* зірочки рейтингу у відгуках */
+.stars {
+    color: #FF5C6A;
+    letter-spacing: .1em;
+}
